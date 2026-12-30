@@ -1,5 +1,7 @@
 # SWF (AS2/AVM1) 转安卓离线 APK：方法与工具
 
+![SWF 转安卓离线 APK 方法与工具海报](docs/poster.png)
+
 把老 Flash 游戏（ActionScript 2 / AVM1）做成安卓离线可玩 APK 的一套流程和踩坑记录。运行时用 Ruffle Web（WASM）解释 SWF，外面套一层触屏控制 `pad.js`，再放进 Capacitor WebView 打成 APK；游戏逻辑改动直接在 SWF 字节码上打补丁，不需要原工程源码。
 
 **前提**：只处理你自己拥有合法授权的游戏文件。本仓库不包含任何游戏本体、SWF、APK、素材、字体、存档、Ruffle 运行时二进制或签名密钥；`tools/` 中的补丁脚本是实际项目的做法留档，里面的文件偏移和数值属于示例，不是通用配置。
